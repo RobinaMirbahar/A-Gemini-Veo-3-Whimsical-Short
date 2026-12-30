@@ -127,3 +127,7 @@ A-Gemini-Veo-3-Whimsical-Short/
    * **Prompt Synthesis ([Google AI Studio](https://aistudio.google.com/?utm_campaign=deveco_gdemembers&utm_source=deveco) / [Gemini API](https://ai.google.dev/gemini-api/docs?utm_campaign=deveco_gdemembers&utm_source=deveco)):** Feed the character invariants from [`prompts/scene-0-intro.md`](prompts/scene-0-intro.md) together with each scene's camera and action block into Gemini to produce shot-locked video generation prompts.
    * **Multi-Shot Video Rendering ([Google Veo 3 on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-0-generate-preview?utm_campaign=deveco_gdemembers&utm_source=deveco) / [DeepMind Veo](https://deepmind.google/models/veo/?utm_campaign=deveco_gdemembers&utm_source=deveco)):** Render each 8-second scene clip using consistent style descriptors (`3D Pixar-style animation, inspired by Luca & Turning Red, warm golden hour village square`).
    * **Timeline Assembly (CapCut / NLE):** Sequence clips `0` through `7` onto a 60-second timeline, layer the wooden crank music box motif, and align the vocal call-and-response beats in Scenes `4–7`.
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/A-Gemini-Veo-3-Whimsical-Short/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
